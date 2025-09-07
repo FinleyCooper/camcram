@@ -1,0 +1,2 @@
+# CamCRAM
+A chrome extension (link [here](https://chromewebstore.google.com/detail/camcram/loilkfnepegoldbpflliimfnmaikabdm)) which gives the option to increase the playback speed of lectures on cambridgelectures.cloud.panopto.eu up to 16x.
